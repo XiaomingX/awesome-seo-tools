@@ -57,6 +57,7 @@
 * [Google Search Console](https://search.google.com/search-console/about) - 官方必备，监控索引状态、点击率及 Core Web Vitals 表现。
 * [Lumar](https://www.lumar.io/) (原 DeepCrawl) - 企业级云端爬虫，适合百万级页面的大型网站技术监测。
 * [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) - 免费工具，快速生成结构化数据代码（JSON-LD）。
+* [Sitewalk - Technical SEO Audit & Monitoring in ChatGPT](https://sitewalkseo.com/) - 在 ChatGPT 中运行 200+ 项技术 SEO 检查，按影响排序问题，修复后可复查，并在出现新的严重问题时发邮件提醒。
 
 ---
 
