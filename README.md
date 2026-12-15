@@ -27,6 +27,8 @@
 * [Ubersuggest](https://neilpatel.com/ubersuggest/) - 界面友好，适合新手和预算有限的个人站长。
 
 ---
+* [SeoByAgents](https://seobyagents.com/) - 通过 MCP、CLI 和 API 为 AI agent 提供关键词、搜索结果、外链及 AI 可见性数据；托管服务需激活账户并使用付费数据额度。
+
 
 ## 🔑 关键词研究工具
 
