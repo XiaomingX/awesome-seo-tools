@@ -57,6 +57,7 @@
 * [Google Search Console](https://search.google.com/search-console/about) - 官方必备，监控索引状态、点击率及 Core Web Vitals 表现。
 * [Lumar](https://www.lumar.io/) (原 DeepCrawl) - 企业级云端爬虫，适合百万级页面的大型网站技术监测。
 * [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) - 免费工具，快速生成结构化数据代码（JSON-LD）。
+* [Basklee Product Schema Generator & Checker](https://basklee.com/en/tools/seo-check) - 免费检查单个页面的 SEO 与 Product/Offer 结构化数据，比较 Google 和 Yandex 的要求，并生成商品 JSON-LD；无需注册。
 
 ---
 
