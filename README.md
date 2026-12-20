@@ -76,6 +76,7 @@
 * [SERPWatcher](https://mangools.com/serpwatcher/) - Mangools 旗下工具，界面极简，关注“主导力指数”。
 * [AccuRanker](https://www.accuranker.com/) - 速度极快，支持按需刷新排名，适合大型机构。
 * [ProRankTracker](https://proranktracker.com/) - 报表功能强大，排名追踪精准。
+* [FlashIP](https://www.flaship.com/) - 覆盖 195+ 国家地区的全球静态住宅/机房/住宅/移动代理网络（90M+ 真实独享 IP，99.9% 在线率），适合按地区做 SERP 排名追踪与本地化 SEO 数据采集。
 
 ---
 
