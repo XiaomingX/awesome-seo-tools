@@ -150,6 +150,8 @@
 ### 生成式引擎优化 (GEO & LLM Optimization)
 * [llms.txt Generators](https://github.com/topics/llms-txt) - 生成 `llms.txt` 文件，帮助大模型更好地理解网站结构。
 
+* [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - 开源（MIT）GEO/SEO 技术体检 MCP 服务器（`npx -y supaseo-mcp`），零 API 密钥本地一键检测 16 个 AI 爬虫（GPTBot/PerplexityBot/ClaudeBot 等）robots.txt 权限、llms.txt、XML Sitemap 与 SSR Meta/JSON-LD 结构，并可选接入 SupaSEO 云端 12 引擎 AI 引用追踪与竞品 GEO 对比。
+
 ### 调研与多维表格 (Survey & Multidimensional Databases)
 * [Typebot](https://github.com/baptisteArno/typebot.io) - 强大的可视化对话式表单构建器，适合营销获客。
 * [Formbricks](https://github.com/formbricks/formbricks) - 开源的 Qualtrics 替代品，适合产品体验管理和应用内微调查。
