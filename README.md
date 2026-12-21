@@ -196,6 +196,7 @@
 * [GetCito](https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool) - 世界上首个专注于 AIO/AEO 和生成式引擎优化 (GEO) 的开源工具。
 * [AutoGEO](https://github.com/topics/generative-engine-optimization) - 自动化优化内容以适应生成式搜索引擎的框架。
 * [AI Monitor](https://github.com/topics/generative-engine-optimization) - 追踪品牌在 ChatGPT、Perplexity 等 AI 平台中的提及情况。
+* [Cytd](https://www.cytd.ai) - 面向中小企业的 AI 可见度（AEO）服务：追踪品牌在 ChatGPT、Gemini、Perplexity、Copilot 中被提及与引用的情况，并提供免费的 AI 可见度报告与代运营修复。
 
 ### 内部工具构建 (Internal Tools)
 * [Appsmith](https://github.com/appsmithorg/appsmith) - **(最流行)** 开发者优先的开源内部工具构建平台，支持拖拽 UI 和 JS 逻辑。
