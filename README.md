@@ -57,6 +57,7 @@
 * [Google Search Console](https://search.google.com/search-console/about) - 官方必备，监控索引状态、点击率及 Core Web Vitals 表现。
 * [Lumar](https://www.lumar.io/) (原 DeepCrawl) - 企业级云端爬虫，适合百万级页面的大型网站技术监测。
 * [Schema Markup Generator](https://technicalseo.com/tools/schema-markup-generator/) - 免费工具，快速生成结构化数据代码（JSON-LD）。
+* [OES DIGITAL AI 爬虫检测与 llms.txt 生成器](https://oesalgo.com/ai-bot-access-checker-hk.html) - 免费检测 ChatGPT、Perplexity、Claude 等 13 个 AI 爬虫访问权限并生成 `robots.txt` 与繁体中文 `llms.txt`。
 
 ---
 
