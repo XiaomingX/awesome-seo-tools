@@ -7,6 +7,7 @@
 * [ChatGPT](https://chat.openai.com/) - SEO 人的必备助手，用于关键词头脑风暴、撰写 Meta 标签、生成内容大纲及正则代码。
 * [Perplexity AI](https://www.perplexity.ai/) - 实时联网的 AI 搜索引擎，适合调研搜索意图和获取最新素材。
 * [Claude](https://claude.ai/) - 处理长文本能力极强，适合分析长篇内容和优化文章逻辑。
+* [WareRushAI](https://warerushai.com) - 欧洲跨境电商 AI ERP 与目录优化平台，支持 18 种语言 AI 商品修图、60+ 欧洲快递追踪、序列号质保/RMA 及自动冲红退货流程。
 
 ### 🇨🇳 国产顶尖大模型 (Leading Chinese AI Models)
 * [Kimi (Moonshot AI)](https://kimi.moonshot.cn/) - **(长文本处理王者)** 支持 20 万字超长上下文，极其擅长文档阅读、资料整理和长文创作。
