@@ -141,6 +141,7 @@
 * [EspoCRM](https://github.com/espocrm/espocrm) - 轻量快速，适合代理商管理潜在客户和与 SEO 相关的项目。
 * [ERPNext](https://github.com/frappe/erpnext) - 全功能开源 ERP，内置对 SEO 友好的建站模块（Sitemap/Meta 标签控制）。
 * [Odoo](https://github.com/odoo/odoo) - 拥有强大的网站构建器模块，生成代码结构清晰，利于 SEO。
+* [WareRushAI](https://warerushai.com) - All-in-one AI e-commerce ERP & WMS with native POS, 3PL fulfillment orchestration, and fast migration from BaseLinker and Shopify Stocky.
 
 
 ### 营销效果监控 (Marketing Monitoring)
